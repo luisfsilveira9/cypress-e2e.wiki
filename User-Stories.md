@@ -50,8 +50,8 @@ Aqui estão as **User Stories** detalhadas para o desafio de automação no **Sa
 - Se o carrinho estiver vazio, deve ser exibida uma mensagem apropriada.  
 
 🔗 **Casos de Teste:**  
-- [CT08 - Remover um produto do carrinho](./Test-Cases#ct08---remover-um-produto-do-carrinho)  
-- [CT09 - Tentar remover um item de um carrinho vazio](./Test-Cases#ct09---tentar-remover-um-item-de-um-carrinho-vazio)  
+- [CT08 - Remover um produto do carrinho](./Test-Cases#-ct08---remover-um-produto-do-carrinho)  
+- [CT09 - Tentar remover um item de um carrinho vazio](./Test-Cases#-ct09---tentar-remover-um-item-de-um-carrinho-vazio)  
 
 ---
 
@@ -67,7 +67,7 @@ Aqui estão as **User Stories** detalhadas para o desafio de automação no **Sa
 - O carrinho deve ser esvaziado após a finalização da compra.  
 
 🔗 **Casos de Teste:**  
-- [CT10 - Finalizar compra com sucesso](./Test-Cases#ct10---finalizar-compra-com-sucesso)  
+- [CT10 - Finalizar compra com sucesso](./Test-Cases#-ct10---finalizar-compra-com-sucesso)  
 
 ---
 
@@ -81,9 +81,9 @@ Aqui estão as **User Stories** detalhadas para o desafio de automação no **Sa
 - A compra só deve ser permitida se todos os campos estiverem corretamente preenchidos.  
 
 🔗 **Casos de Teste:**  
-- [CT11 - Tentativa de checkout sem preencher os campos obrigatórios](./Test-Cases#ct11---tentativa-de-checkout-sem-preencher-os-campos-obrigatorios)  
-- [CT12 - Inserir CEP inválido no checkout](./Test-Cases#ct12---inserir-cep-invalido-no-checkout)  
-- [CT13 - Tentar finalizar compra sem itens no carrinho](./Test-Cases#ct13---tentar-finalizar-compra-sem-itens-no-carrinho)  
+- [CT11 - Tentativa de checkout sem preencher os campos obrigatórios](./Test-Cases#-ct11---tentativa-de-checkout-sem-preencher-os-campos-obrigatórios)  
+- [CT12 - Inserir CEP inválido no checkout](./Test-Cases#-ct12---inserir-cep-inválido-no-checkout)  
+- [CT13 - Tentar finalizar compra sem itens no carrinho](./Test-Cases#-ct13---tentar-finalizar-compra-sem-itens-no-carrinho)  
 
 ---
 
