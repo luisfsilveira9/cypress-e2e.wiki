@@ -16,7 +16,7 @@ Aqui estão as **User Stories** detalhadas para o desafio de automação no **Sa
 
 🔗 **Casos de Teste:**  
 - [CT01 - Login bem-sucedido](./Test-Cases#ct01---login-bem-sucedido)  
-- [CT02 - Login com senha incorreta](./Test-Cases#ct02---login-com-senha-incorreta)  
+- [CT02 - Login com senha incorreta](./Test-Cases#-ct02---login-com-senha-incorreta)  
 - [CT03 - Login com usuário inexistente](./Test-Cases#ct03---login-com-usuario-inexistente)  
 - [CT04 - Login sem preencher os campos](./Test-Cases#ct04---login-sem-preencher-os-campos)  
 
