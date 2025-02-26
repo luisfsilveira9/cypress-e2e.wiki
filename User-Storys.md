@@ -2,7 +2,7 @@
 Aqui estão algumas User Stories detalhadas para o desafio de automação no SauceDemo.
 ***
 
-### 🛠️ User Story 1: Login no Sistema
+## 🛠️ User Story 1: Login no Sistema
 **Como** um usuário do SauceDemo
 
 **Quero** acessar minha conta com credenciais válidas
