@@ -9,7 +9,7 @@ Aqui estão algumas User Stories detalhadas para o desafio de automação no Sau
 
 **Para** visualizar os produtos disponíveis
 
-### ✅ Critérios de Aceitação:
+> ### ✅ Critérios de Aceitação:
 
 O usuário deve conseguir fazer login com credenciais válidas.
 Se o login for bem-sucedido, o usuário deve ser redirecionado para a página de produtos.
