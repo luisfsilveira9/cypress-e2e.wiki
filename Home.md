@@ -1,11 +1,9 @@
-# 📝 Descrição:
-Repositório de testes automatizados E2E para o SauceDemo, utilizando Cypress e GitHub Actions. 
+# 📚 Bem-vindo ao Wiki do Projeto Cypress E2E
 
-### Aqui você encontrará:
-✅ Testes automatizados para login, carrinho e checkout
+Este Wiki contém toda a documentação do nosso projeto de automação de testes E2E.
 
-✅ Implementação de Page Object Model (POM) para melhor organização
+## 📖 Documentação  
 
-✅ Pipeline automatizado rodando no GitHub Actions
-
-✅ Relatórios de execução para análise dos testes
+- [User Stories](./User-Stories)  
+- (Futuramente) [Casos de Teste](./Test-Cases)  
+- (Futuramente) [Guia de Configuração](./Setup-Guide)  
