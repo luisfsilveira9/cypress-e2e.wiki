@@ -33,9 +33,9 @@ Aqui estão as **User Stories** detalhadas para o desafio de automação no **Sa
 - O usuário deve conseguir visualizar os produtos adicionados na página do carrinho.  
 
 🔗 **Casos de Teste:**  
-- [CT05 - Adicionar um produto ao carrinho](./Test-Cases#ct05---adicionar-um-produto-ao-carrinho)  
-- [CT06 - Adicionar múltiplos produtos ao carrinho](./Test-Cases#ct06---adicionar-multiplos-produtos-ao-carrinho)  
-- [CT07 - Validar se o contador do carrinho é atualizado corretamente](./Test-Cases#ct07---validar-contador-do-carrinho)  
+- [CT05 - Adicionar um produto ao carrinho](./Test-Cases#-ct05---adicionar-um-produto-ao-carrinho)  
+- [CT06 - Adicionar múltiplos produtos ao carrinho](./Test-Cases#-ct06---adicionar-multiplos-produtos-ao-carrinho)  
+- [CT07 - Validar se o contador do carrinho é atualizado corretamente](./Test-Cases#-ct07---validar-contador-do-carrinho)  
 
 ---
 
